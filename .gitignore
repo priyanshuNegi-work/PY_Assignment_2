@@ -8,6 +8,6 @@ __pycache__/
 *.pyc
 
 # Environment
-venv
+venv/
 env/
 .DS_Store
