@@ -1,6 +1,13 @@
-venv/ 
-__pycache__/ 
-*.db 
-*.log 
-*.csv 
+# Database and Logs
+*.db
+*.log
+rejected_records.csv
+
+# Python folders
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
+env/
 .DS_Store

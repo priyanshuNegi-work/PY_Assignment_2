@@ -57,16 +57,8 @@ pip install requests pandas
 
 
 ### Execute Pipeline:
-
-### **Bash**
-### 1. Fetch & Clean Data
-```
-python load.py  
-```
-
-### 2. Generate BI Report
-```
-python analyze.py
+```bash
+python main.py
 ```
 
 
